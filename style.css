@@ -1,0 +1,51 @@
+body{
+    margin:0px;
+    padding:0px;
+    box-sizing: border-box;
+}
+.heading{
+    display: flex;
+    justify-content: space-between;
+    
+}
+.img{
+    height: 60px;
+    width: 100px;
+    position: relative;
+    left:40px
+
+}
+.opt {
+    gap: 5px;
+    position: relative;
+    top: 25px;
+    border: none;
+    background-color: white;
+    font-size: 15px;
+    font-weight: bold;
+    
+}
+.inf{
+    position: relative;
+    right: 25px;
+    top: 25px;
+    border: none;
+    background-color: white;
+    font-size: 15px;
+    font-weight: bold;
+}
+.search{
+    width: 450px;
+    height: 30px;
+    position: relative;
+    top: 15px;
+}
+.middle{
+    justify-content: center;
+}
+.foot{
+    height:"200px" ;
+    width:"1200px";
+    position: relative;
+    left: 30px;
+}
